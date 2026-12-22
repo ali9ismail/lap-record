@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="مسودة اتفاق نشر لعبة Lap Record باللغة العربية">
+  <title>اتفاق نشر لعبة Lap Record</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #302728;
+      --muted: #776d6c;
+      --rule: #e4dddd;
+      --accent: #725650;
+      --paper: #fff;
+      --ground: #f5f2ef;
+    }
+    * { box-sizing: border-box; }
+    html { direction: rtl; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--ground);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.9;
+      text-align: start;
+    }
+    main {
+      width: min(100% - 32px, 900px);
+      margin: 28px auto;
+      padding: clamp(22px, 5vw, 54px);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 10px 32px rgba(45, 34, 33, .06);
+    }
+    header {
+      padding-block-end: 24px;
+      border-block-end: 1px solid var(--rule);
+      margin-block-end: 26px;
+    }
+    h1, h2, h3, p { margin-block-start: 0; }
+    h1 {
+      margin-block-end: 5px;
+      color: #493a38;
+      font-size: clamp(1.7rem, 4.4vw, 2.35rem);
+      line-height: 1.45;
+      font-weight: 700;
+    }
+    .date { margin: 0; color: var(--muted); font-size: .95rem; }
+    .intro { margin: 18px 0 0; }
+    section { margin-block: 28px; }
+    h2 {
+      margin-block-end: 12px;
+      color: var(--accent);
+      font-size: 1.45rem;
+      line-height: 1.55;
+    }
+    h3 {
+      margin-block: 5px 10px;
+      color: var(--accent);
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .notice {
+      padding: 16px 18px;
+      background: #faf7f5;
+      border-inline-start: 3px solid #b99b8f;
+      border-radius: 6px;
+    }
+    .notice h2 { margin-block-end: 4px; font-size: 1.2rem; }
+    .notice p { margin: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      margin-block-start: 12px;
+      font-size: .98rem;
+    }
+    th, td {
+      padding: 12px 14px;
+      border-block-end: 1px solid var(--rule);
+      text-align: start;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    thead th { color: var(--muted); font-weight: 600; background: #fbfaf9; }
+    tbody th[scope="row"] { width: 26%; color: #554644; font-weight: 650; }
+    .parties-table tbody th[scope="row"] { width: 29%; }
+    .fields { margin: 0; }
+    .party-name { margin: 0 0 5px; font-weight: 650; }
+    .fields > div {
+      display: grid;
+      grid-template-columns: minmax(8.5rem, 10rem) minmax(0, 1fr);
+      gap: 8px 14px;
+      padding-block: 5px;
+    }
+    .fields dt { color: var(--muted); }
+    .fields dd { margin: 0; min-width: 0; }
+    .blank {
+      display: inline-block;
+      width: min(11rem, 38vw);
+      min-width: 6rem;
+      height: 1.15em;
+      vertical-align: baseline;
+      border-block-end: 1px solid #786c6a;
+    }
+    .blank.short { width: min(7rem, 30vw); min-width: 4.5rem; }
+    .blank.long { width: min(17rem, 55vw); min-width: 8rem; }
+    .clause { padding-block-start: 8px; }
+    .clause-label {
+      margin: 0 0 2px;
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 600;
+    }
+    .clause h2 { margin-block-end: 10px; }
+    .clause p { margin-block: 0 12px; }
+    ul { margin: 8px 0 0; padding-inline-start: 1.3rem; }
+    li { padding-inline-start: 3px; margin-block: 7px; }
+    .signatures { margin-block-start: 34px; padding-block-start: 24px; border-block-start: 1px solid var(--rule); }
+    .signature-party { margin-block: 18px 24px; }
+    .signature-party h3 { margin-block-end: 9px; }
+    .signature-line { display: grid; grid-template-columns: minmax(5rem, 8rem) 1fr; gap: 12px; align-items: end; margin-block: 9px; }
+    .signature-line .blank { width: 100%; min-width: 0; }
+    footer { padding-block-start: 18px; border-block-start: 1px solid var(--rule); color: var(--muted); font-size: .94rem; }
+    footer p { margin: 0; }
+    bdi { unicode-bidi: isolate; }
+    @media (max-width: 620px) {
+      body { font-size: 15px; line-height: 1.85; }
+      main { width: 100%; margin: 0; padding: 22px 16px 30px; border: 0; border-radius: 0; box-shadow: none; }
+      header { padding-block-end: 18px; margin-block-end: 20px; }
+      h1 { font-size: 1.62rem; }
+      h2 { font-size: 1.28rem; }
+      .notice { padding: 13px 14px; }
+      .data-table, .data-table tbody, .data-table tr { display: block; width: 100%; }
+      .data-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+      .data-table tr { margin-block: 10px; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+      .data-table th[scope="row"], .data-table td { display: block; width: 100%; border: 0; padding: 11px 12px; }
+      .data-table th[scope="row"] { background: #fbfaf9; border-block-end: 1px solid var(--rule); }
+      .fields > div { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 6px; }
+      .fields dd { min-height: 1.5em; }
+      .blank { width: min(10rem, 48vw); }
+      .blank.long { width: min(13rem, 58vw); }
+      .signature-line { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 9px; }
+    }
+    @media print {
+      body { background: #fff; font-size: 11pt; }
+      main { width: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+      section, table, .signature-party { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>اتفاق نشر لعبة <bdi dir="ltr">Lap Record</bdi></h1>
+      <p class="date">مسودة ٢٢ ديسمبر ٢٠٢٦</p>
+      <p class="intro">اتفاق بين علي إسماعيل (صاحب اللعبة) وناشر بيرفع اللعبة على حسابه في <bdi dir="ltr">Google Play</bdi>. مكتوب بلغة واضحة، والخانات اللي فيها خط فاضي تتملى قبل التوقيع.</p>
+    </header>
+
+    <section class="notice" aria-labelledby="blank-fields-title">
+      <h2 id="blank-fields-title">الخانات الفاضية</h2>
+      <p>قبل التوقيع تتملى: نسبة الناشر، ومدة الاتفاق، ومواعيد الدفع، ومدة الإشعار قبل الإنهاء، وبيانات الطرفين.</p>
+    </section>
+
+    <section class="parties" aria-labelledby="parties-title">
+      <h2 id="parties-title">الطرفان</h2>
+      <h3>مين الطرفين</h3>
+      <table class="data-table parties-table">
+        <thead><tr><th scope="col">الطرف</th><th scope="col">البيانات</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row">الطرف الأول (صاحب اللعبة)</th>
+            <td>
+              <p class="party-name">علي إسماعيل</p>
+              <dl class="fields">
+                <div><dt>صفته</dt><dd>مالك اللعبة والكود والأصول</dd></div>
+                <div><dt>رقم الموبايل أو الإيميل</dt><dd><span class="blank long" aria-label="خانة فارغة"></span></dd></div>
+              </dl>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">الطرف الثاني (الناشر)</th>
+            <td>
+              <dl class="fields">
+                <div><dt>حسابه على <bdi dir="ltr">Google Play</bdi></dt><dd><span class="blank long" aria-label="خانة فارغة"></span></dd></div>
+                <div><dt>رقم الموبايل أو الإيميل</dt><dd><span class="blank long" aria-label="خانة فارغة"></span></dd></div>
+              </dl>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="game-title">
+      <h2 id="game-title">اللعبة</h2>
+      <h3>اللعبة اللي الاتفاق عليها</h3>
+      <table class="data-table">
+        <thead><tr><th scope="col">البيان</th><th scope="col">التفاصيل</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">اسم اللعبة</th><td><bdi dir="ltr">Lap Record</bdi></td></tr>
+          <tr><th scope="row">الباكدج</th><td><bdi dir="ltr">com.nitro.racing3d</bdi></td></tr>
+          <tr><th scope="row">نوعها</th><td>لعبة سباق سيارات ثلاثية الأبعاد للأندرويد</td></tr>
+          <tr><th scope="row">اللي عملها</th><td>علي إسماعيل: الكود والأصول والموديولات والموسيقى</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-1">
+      <p class="clause-label">البند ١</p>
+      <h2 id="clause-1">الملكية وحق النشر</h2>
+      <p>الكود والأصول والموديولات والموسيقى واسم اللعبة ملك علي إسماعيل بالكامل، وبيفضل ملكه بعد الاتفاق ده.</p>
+      <p>الناشر بياخد حق واحد بس: إنه ينشر اللعبة على <bdi dir="ltr">Google Play</bdi> من حسابه.</p>
+      <p>الحق غير حصري، يعني علي يقدر ينشر اللعبة بنفسه أو يتفق مع ناشر تاني.</p>
+      <p>الحق محدود بمدة: <span class="blank" aria-label="خانة فارغة"></span> (اكتب المدة: شهر أو سنة) من تاريخ التوقيع، وبيتجدد بموافقة مكتوبة من الطرفين.</p>
+      <p>ممنوع على الناشر ينشر اللعبة على أي متجر أو منصة تانية غير <bdi dir="ltr">Google Play</bdi> من غير موافقة علي الكتابية.</p>
+      <p>الناشر مش بياخد أي ملكية في اللعبة أو أي جزء منها، ومش من حقه يبيعها أو يرخصها أو يسجل اسمها باسمه.</p>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-2">
+      <p class="clause-label">البند ٢</p>
+      <h2 id="clause-2">نسبة الأرباح</h2>
+      <p>نسبة الناشر من صافي أرباح اللعبة <span class="blank" aria-label="خانة فارغة"></span> <bdi dir="ltr">%</bdi>، والباقي لعلي إسماعيل.</p>
+      <ul>
+        <li>الحساب بيتم بعد خصم نسبة جوجل. يعني النسبة بتتحسب على المبلغ اللي جوجل بتحوله بعد ما تاخد نسبتها (٣٠٪ أو ١٥٪ حسب برنامج جوجل) وبعد الضرائب اللي بتخصمها، مش على إجمالي سعر البيع.</li>
+        <li>الأرباح هنا معناها كل دخل اللعبة اللي بييجي من <bdi dir="ltr">Google Play</bdi>.</li>
+        <li>أي مبلغ بيتخصم غير نسبة جوجل والضرائب لازم يكون مكتوب في الكشف بسببه. مفيش خصم لحاجة مش مكتوبة.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-3">
+      <p class="clause-label">البند ٣</p>
+      <h2 id="clause-3">التقارير والدفع</h2>
+      <ul>
+        <li>كشف شهري: الناشر بيبعت لعلي كشف حساب عن كل شهر خلال <span class="blank short" aria-label="خانة فارغة"></span> يوم من نهاية الشهر.</li>
+        <li>الكشف فيه: عدد التحميلات، وإجمالي الإيراد، ونسبة جوجل، والصافي، ونصيب كل طرف، وسكرين شوت من <bdi dir="ltr">Google Play Console</bdi>.</li>
+        <li>الدفع بيتم خلال <span class="blank short" aria-label="خانة فارغة"></span> يوم من نهاية الشهر.</li>
+        <li>طريقة الدفع: <bdi dir="ltr">InstaPay</bdi> أو فودافون كاش على الرقم اللي علي هيحدده. علي مش عنده حساب بنكي، فالدفع مش بيتم بتحويل بنكي.</li>
+        <li>لو الإيراد بيوصل بالدولار، التحويل بيتحسب بسعر الصرف يوم الدفع، والناشر بيكتب السعر اللي حسب بيه في الكشف.</li>
+        <li>لو المبلغ المستحق أقل من <span class="blank short" aria-label="خانة فارغة"></span> جنيه، بيتجمع ويتدفع مع الشهر اللي بعده.</li>
+        <li>لو الدفع اتأخر أكتر من <span class="blank short" aria-label="خانة فارغة"></span> يوم، علي من حقه يوقف النشر زي ما البند ٧ بيقول.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-4">
+      <p class="clause-label">البند ٤</p>
+      <h2 id="clause-4">الرفع ومفتاح التوقيع والاختبار</h2>
+      <ul>
+        <li>الناشر هو اللي بيرفع اللعبة على حسابه في <bdi dir="ltr">Google Play</bdi>، وهو اللي بيعمل الاختبار المقفول اللي جوجل بتطلبه قبل النشر العام: ١٢ تستر على الأقل لمدة ١٤ يوم متواصل. المسؤولية إن الاختبار يتم صح على الناشر.</li>
+        <li>مفتاح التوقيع بيفضل مع علي، وعلي بيسلم الناشر ملف <bdi dir="ltr">AAB</bdi> موقع جاهز للرفع.</li>
+        <li><bdi dir="ltr">Play App Signing</bdi> بيتفعل، ومفتاح الرفع بيفضل مع علي. الناشر مش بيطلبه ولا ينسخه ولا يغيره.</li>
+        <li>الناشر مش بيعمل أي تعديل على الملف الموقع قبل الرفع، ومش بيرفع نسخة غير اللي علي سلمها.</li>
+        <li>وصف المتجر وصور المتجر بيتكتبوا بموافقة علي قبل الرفع، والناشر مسؤول عن إنهم مطابقين لسياسات جوجل.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-5">
+      <p class="clause-label">البند ٥</p>
+      <h2 id="clause-5">ضمانات الطرفين</h2>
+      <p>كل طرف بيضمن الحاجات اللي في جانبه.</p>
+      <ul>
+        <li>الناشر بيقر ويضمن إن حسابه على <bdi dir="ltr">Google Play</bdi> شغال وسليم، ومتقفلش قبل كده، ومفيش عليه مخالفة أو تحذير يمنع النشر، وإنه مسؤول عن أي مخالفة سببها هو أو حسابه.</li>
+        <li>الناشر مسؤول عن إنه ميعملش بحسابه حاجة تتسبب في إن اللعبة تتشال أو الحساب يتقفل.</li>
+        <li>علي بيضمن إن الأصول اللي في اللعبة (الموديولات والصور والموسيقى) مرخصة بترخيص <bdi dir="ltr">CC0</bdi>، وده ترخيص بيسمح بالاستخدام التجاري، وإن مفيش حقوق طرف تالت في الكود.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-6">
+      <p class="clause-label">البند ٦</p>
+      <h2 id="clause-6">مطالبات الحقوق</h2>
+      <ul>
+        <li>لو حصلت مطالبة حقوق أو شكوى بسبب الأصول اللي في اللعبة، علي هو المسؤول عنها، وبيتعامل معاها ويتحمل نتيجتها.</li>
+        <li>لو حصلت بسبب طريقة النشر أو الإعلانات أو وصف المتجر أو صوره، الناشر هو المسؤول عنها.</li>
+        <li>الطرف المسؤول بيبلغ الطرف التاني أول ما يعرف، وبيتعاون معاه في الرد على جوجل لو احتاج.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-7">
+      <p class="clause-label">البند ٧</p>
+      <h2 id="clause-7">إنهاء الاتفاق</h2>
+      <ul>
+        <li>أي طرف يقدر ينهي الاتفاق بإشعار مكتوب للطرف التاني قبل <span class="blank short" aria-label="خانة فارغة"></span> يوم.</li>
+        <li>بعد الإنهاء، الناشر بيشيل اللعبة من حسابه على <bdi dir="ltr">Google Play</bdi> خلال <span class="blank short" aria-label="خانة فارغة"></span> يوم، إلا لو الطرفين اتفقوا كتابة إن اللعبة تتنقل لحساب تاني.</li>
+        <li>لو اللعبة هتتنقل، الناشر بيتعاون في النقل وبيوافق على الطلبات اللي جوجل بتطلبها من صاحب الحساب القديم.</li>
+        <li>علي من حقه يوقف النشر فورًا من غير إشعار لو الأرباح مدفعتش في ميعادها، أو لو الناشر خالف بنود الاتفاق.</li>
+        <li>أي مبلغ مستحق قبل الإنهاء بيتحسب ويتدفع في ميعاده.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-8">
+      <p class="clause-label">البند ٨</p>
+      <h2 id="clause-8">السرية وعدم النسخ</h2>
+      <ul>
+        <li>الناشر ميفصحش عن الكود المصدري أو ملفات المشروع لأي حد، وميعملش نسخ منها ولا من أي جزء من اللعبة.</li>
+        <li>ممنوع يعمل تعديلات أو نسخة معدلة أو لعبة تانية مبنية على الكود من غير موافقة علي الكتابية.</li>
+        <li>الناشر ميفصحش بتفاصيل الاتفاق لحد من غير موافقة علي، إلا لو القانون أو جوجل طلبوا كده.</li>
+        <li>السرية مستمرة حتى بعد إنهاء الاتفاق.</li>
+      </ul>
+    </section>
+
+    <section class="clause" aria-labelledby="clause-9">
+      <p class="clause-label">البند ٩</p>
+      <h2 id="clause-9">أي تعديل على الاتفاق</h2>
+      <ul>
+        <li>أي تعديل أو إضافة لازم يكون مكتوب وموافق عليه من الطرفين.</li>
+        <li>الموافقة الكتابية معناها توقيع على نسخة جديدة، أو رسالة مكتوبة من الطرفين (إيميل أو واتساب) فيها التعديل بالكلام.</li>
+        <li>الكلام الشفهي أو الوعود اللي مش مكتوبة مش بيلغي أي بند هنا.</li>
+      </ul>
+    </section>
+
+    <section class="signatures" aria-labelledby="signatures-title">
+      <p class="clause-label">التوقيع</p>
+      <h2 id="signatures-title">التوقيع والتاريخ</h2>
+      <div class="signature-party">
+        <h3>الطرف الأول (صاحب اللعبة)</h3>
+        <p>الاسم: علي إسماعيل</p>
+        <p class="signature-line"><span>التوقيع</span><span class="blank" aria-label="خانة فارغة"></span></p>
+        <p class="signature-line"><span>التاريخ</span><span class="blank" aria-label="خانة فارغة"></span></p>
+      </div>
+      <div class="signature-party">
+        <h3>الطرف الثاني (الناشر)</h3>
+        <p class="signature-line"><span>الاسم</span><span class="blank" aria-label="خانة فارغة"></span></p>
+        <p class="signature-line"><span>التوقيع</span><span class="blank" aria-label="خانة فارغة"></span></p>
+        <p class="signature-line"><span>التاريخ</span><span class="blank" aria-label="خانة فارغة"></span></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>دي مسودة مكتوبة للمساعدة، ومش استشارة قانونية. راجعوها مع محامي قبل التوقيع.</p>
+    </footer>
+  </main>
+</body>
+</html>
