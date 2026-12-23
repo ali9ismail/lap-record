@@ -28,12 +28,12 @@
 <body>
 <main>
   <h1>Privacy Policy · سياسة الخصوصية</h1>
-  <p class="updated">Last updated 21 December 2026</p>
+  <p class="updated">Last updated 23 December 2026</p>
   <p class="intro">Lap Record is a 3D car racing game that runs offline. This policy is in Arabic first, then in English.</p>
 
   <p class="lang-label">بالعربي</p>
   <section dir="rtl" lang="ar">
-    <p>آخر تحديث: 21 ديسمبر 2026. توضح هذه الصفحة ما يحدث لبياناتك عند لعب Lap Record.</p>
+    <p>آخر تحديث: 23 ديسمبر 2026. توضح هذه الصفحة ما يحدث لبياناتك عند لعب Lap Record.</p>
 
     <h2>١. نظرة عامة</h2>
     <p>Lap Record لعبة سباق سيارات ثلاثية الأبعاد. تعمل هذه النسخة دون اتصال بالإنترنت، ولا تحتاج اللعبة إلى اتصال إلا عند اختيار اللعب عبر الإنترنت مع صديقك.</p>
@@ -48,9 +48,10 @@
     <h2>٣. لا حسابات ولا بيانات شخصية</h2>
     <p>لا تتضمن اللعبة تسجيل دخول ولا حسابًا، ولا تطلب منك اسمك أو بريدك الإلكتروني أو رقم هاتفك أو موقعك. ولا تجمع أي بيانات شخصية أو ترسلها.</p>
 
-    <h2>٤. اللعب عبر الإنترنت (PeerJS)</h2>
-    <p>عند اللعب عبر الإنترنت مع صديقك، تنشئ اللعبة كود غرفة (room code) وتشاركه مع صديقك، ويُستخدم هذا الكود لربط الجهازين ببعضهما. ويجري ربط الجهازين عبر خدمة PeerJS، أي عبر السيرفر العام لخدمة PeerJS، وهي خدمة خارجية لا نملكها ولا نتحكم فيها. أما اللعب نفسه فيجري مباشرة بين اللاعبين، ولا يوجد أي خادم لنا يمر عليه اللعب أو يخزن أي شيء.</p>
-    <p>قد يطّلع السيرفر العام لخدمة PeerJS على البيانات التقنية اللازمة لفتح الاتصال، مثل عنوان <bdi>IP</bdi> الخاص بك ومعرّف الجلسة. وبما أن الاتصال مباشر بين اللاعبين، فإن اللعب عبر الإنترنت يكشف عنوان <bdi>IP</bdi> الخاص بك للاعب الآخر في السباق نفسه. واللعبة نفسها لا تأخذ منك ولا من اللاعب الآخر أي بيانات شخصية.</p>
+    <h2>٤. اللعب عبر الإنترنت</h2>
+    <p>عند اللعب عبر الإنترنت مع لاعب آخر، تنشئ اللعبة كود غرفة (room code) وتشاركه معه، ويُستخدم هذا الكود لربط الجهازين ببعضهما عبر السيرفر العام لخدمة <bdi>PeerJS</bdi>، وهي خدمة خارجية لا نملكها ولا نتحكم فيها.</p>
+    <p>ويتصل جهازك بعد ذلك مباشرة بجهاز اللاعب الآخر باستخدام <bdi>WebRTC</bdi>، ولا يوجد أي خادم لنا يمر عليه اللعب أو يخزّن أي شيء. ولكي تجد اللعبة مسارًا بين الجهازين، تستخدم سيرفرات <bdi>Google</bdi> العامة لخدمة <bdi>STUN</bdi> وخدمة <bdi>OpenRelay</bdi> العامة لخدمة <bdi>TURN</bdi>.</p>
+    <p>هذا يعني أن عنوان <bdi>IP</bdi> الخاص بك وبيانات الاتصال الأساسية تكون ظاهرة للاعب الآخر ولهذه الخدمات أثناء السباق. ولا تُرسل أي بيانات حساب أو اسم أو بريد إلكتروني أو موقع، ولا يُسجَّل أو يُخزَّن أي شيء من جانبنا.</p>
 
     <h2>٥. الأذونات التي يطلبها التطبيق</h2>
     <p>الأذونات التي يطلبها التطبيق هي:</p>
@@ -90,9 +91,10 @@
     <h2>3. No accounts, no personal data</h2>
     <p>There is no sign-in and no account. The game does not ask for your name, email address, phone number or location. It does not collect or send personal data.</p>
 
-    <h2>4. Online play (PeerJS)</h2>
-    <p>When you race online with a friend, the game creates a room code that you share with your friend, and that code connects the two phones. The two phones are connected through PeerJS, meaning PeerJS's public server, a third-party service we do not own or control. The race itself runs directly between the players, and we run no server that carries the race or stores anything.</p>
-    <p>The PeerJS public server may see the technical data it needs to open the connection, such as your IP address and a session identifier. Because the connection is direct between the players, playing online reveals your IP address to the other player in the same race. The game itself does not take personal data from you or from the other player.</p>
+    <h2>4. Online play</h2>
+    <p>When you race online with another player, the game creates a room code that you share with them, and that code connects the two devices through the PeerJS public server, a third-party service we do not own or control.</p>
+    <p>Your device then connects directly to the other player's device using WebRTC, and we run no server that carries the race or stores anything. To find a route between the two devices, the game uses Google's public STUN servers and the OpenRelay public TURN service.</p>
+    <p>This means your IP address and basic connection details are visible to the other player and to those services during the race. No account, name, email or location is sent, and nothing is recorded or stored on our side.</p>
 
     <h2>5. Permissions the app asks for</h2>
     <p>The app asks for these permissions:</p>
